@@ -31,6 +31,9 @@
   puis vrai `git add` pour commiter).
 - À refaire : générer mes échantillons avec git plutôt qu'à la main ; faire expliquer le
   code fonction par fonction au lieu de lire 159 lignes d'un bloc.
+- Bloqué : commit posé sur main au lieu d'une branche.
+- À refaire : récupéré avec `git branch docs/notes` pour sauver le commit, puis
+  `git reset --hard origin/main` pour remettre main d'aplomb, puis push depuis la branche.
 
 ## Général
 - Intention en français d'abord, commande ensuite, puis lire la réponse du terminal.
